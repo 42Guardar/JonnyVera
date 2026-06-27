@@ -1,0 +1,6 @@
+{
+  "name": "Portafolio y Hoja de Vida - Johnny Vera",
+  "description": "Una hoja de vida tipo portafolio profesional e interactiva para Johnny Javier Vera Cedeño, con opción de descarga en PDF de alta calidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
